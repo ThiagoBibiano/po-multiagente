@@ -181,7 +181,7 @@ O repositório do TG é **público**. Por isso o conjunto-teste não pode ficar 
 | F4 Interface e Colab | Gradio, notebook, Drive, aviso de privacidade; **teste com o usuário** quando a F2 atingir a meta na partição de conferência | — | Mínima implementada (seção 11): Gradio, notebook e aviso. Faltam Drive, retomada e o teste com o usuário |
 | F5 Conjunto-teste (paralelo desde F1) | Formato, `validar-instancia`, 24 instâncias, revisão cruzada | Não | Pendente |
 | F6 Avaliação e experimento | Critérios 1–4, McNemar, taxonomia, executor, exportação `.tex` | Sim | Pronta (31/10/2026), sem a rodada |
-| F7 Congelamento | v1.0 + DOI → experimento → `importa_resultados.py` → TG2 | — | Pendente |
+| F7 Congelamento | Tag v1.0.0 → experimento → `importa_resultados.py` → TG2 (sem DOI, decisão de 07/11/2026) | Sim | Em andamento |
 
 **Meta de versão efetiva (aprovada em 26/09/2026):** na partição de conferência, ≥ 80% de ponta a ponta (critério 2) e ≥ 70% de solução correta (critério 3).
 

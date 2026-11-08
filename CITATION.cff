@@ -5,6 +5,8 @@ authors:
   - family-names: "da Silva"
     given-names: "Thiago Bibiano"
 license: MIT
+version: "1.0.0"
+date-released: "2026-11-08"
 repository-code: "https://github.com/ThiagoBibiano/po-multiagente"
 keywords:
   - pesquisa operacional

@@ -5,6 +5,8 @@ o projeto segue [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ## [Não publicado]
 
+## [1.0.0] - 2026-11-08
+
 ### Adicionado
 
 - Fundação do repositório (F0): pacote `po_multiagente` em layout `src/`,

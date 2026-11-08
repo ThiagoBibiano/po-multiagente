@@ -1,6 +1,6 @@
 [project]
 name = "po-multiagente"
-version = "0.1.0.dev0"
+version = "1.0.0"
 description = "Plataforma multiagente low-code que formula, resolve e explica problemas de PL e PLIM descritos em português."
 readme = "README.md"
 license = "MIT"
