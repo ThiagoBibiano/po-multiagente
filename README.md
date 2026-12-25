@@ -43,6 +43,11 @@ esclarecer os dados que a plataforma não conseguir ler e ver o resultado, com
 a explicação primeiro e a formulação, a especificação e as validações em abas.
 O botão *Carregar exemplo* traz o piloto da marcenaria.
 
+O modelo padrão é o `gemini-3.5-flash-lite`. Para usar o `gemini-3.5-flash`,
+que acerta um pouco mais mas é mais lento e tem cota gratuita menor (cerca de
+20 chamadas por dia), escolha-o no campo *modelo* da célula 2 do notebook ou
+passe `iniciar("gemini-3.5-flash")`. Os dois usam a chave `GEMINI_API_KEY`.
+
 `iniciar(interface="chat")` abre a mesma plataforma em forma de conversa. Você
 descreve o problema e, se tiver, anexa as planilhas, em uma ou várias mensagens.
 Sem planilhas, a plataforma monta tabelas com os números que você escreveu,

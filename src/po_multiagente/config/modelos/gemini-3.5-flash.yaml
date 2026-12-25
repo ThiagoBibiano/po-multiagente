@@ -1,7 +1,8 @@
-# Perfil para um teste exploratório fora do experimento (03/12/2026): o Flash,
-# um degrau acima do Flash-Lite na mesma geração, no nível gratuito. Tudo o
-# mais é igual ao perfil gemini-3.5-flash-lite, inclusive a temperatura, para
-# que só o modelo mude. Nota: no nível gratuito a Google usa os dados para
+# Alternativa ao padrão (gemini-3.5-flash-lite) que o usuário pode escolher no
+# Colab: o Flash, um degrau acima na mesma geração. Testado fora do experimento
+# v1.0.0 (dezembro de 2026). Tudo o mais é igual ao perfil do Flash-Lite,
+# inclusive a temperatura, para que só o modelo mude. No nível gratuito, cerca
+# de 20 chamadas por dia. Nota: no nível gratuito a Google usa os dados para
 # melhorar os produtos (aceito pelo autor em 28/09/2026).
 id: gemini-3.5-flash
 provedor: google

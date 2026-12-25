@@ -7,6 +7,12 @@ o projeto segue [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
 ### Adicionado
 
+- Perfil `gemini-3.5-flash` e escolha do modelo no notebook do Colab (campo
+  *modelo*, com o `gemini-3.5-flash-lite` como padrão); `iniciar` já aceitava
+  o perfil como argumento.
+
+### Adicionado
+
 - Fundação do repositório (F0): pacote `po_multiagente` em layout `src/`,
   camadas com contratos de importação (import-linter), ruff, mypy estrito,
   pytest com hypothesis, pre-commit e CI.
