@@ -253,7 +253,8 @@ def iniciar(
     ``GEMINI_API_KEY``) ou, no Colab, dos Secrets com o mesmo nome.
 
     Args:
-        perfil: Perfil do modelo; o padrão é o do experimento.
+        perfil: Perfil do modelo (por exemplo, ``gemini-3.5-flash``); o padrão é o do
+            experimento (``gemini-3.5-flash-lite``).
         compartilhar: Gera um link público temporário do Gradio.
         interface: ``etapas`` (formulário em passos) ou ``chat`` (conversa).
     """

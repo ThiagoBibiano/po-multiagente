@@ -9,6 +9,7 @@ No Colab::
     from po_multiagente import iniciar
     iniciar()                    # chave lida dos Secrets do Colab (por exemplo, GEMINI_API_KEY)
     iniciar(interface="chat")    # a mesma plataforma, em forma de conversa
+    iniciar("gemini-3.5-flash")  # outro modelo (o padrão é o gemini-3.5-flash-lite)
 """
 
 from importlib.metadata import version
@@ -28,7 +29,8 @@ def iniciar(
     """Abre a interface Gradio (extra ``po-multiagente[interface]``).
 
     Args:
-        perfil: Perfil do modelo; o padrão é o do experimento.
+        perfil: Perfil do modelo (por exemplo, ``gemini-3.5-flash``); o padrão é o do
+            experimento (``gemini-3.5-flash-lite``).
         compartilhar: Gera um link público temporário do Gradio.
         interface: ``etapas`` (formulário em passos) ou ``chat`` (conversa).
     """

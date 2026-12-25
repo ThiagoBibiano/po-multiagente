@@ -1,0 +1,26 @@
+# Alternativa ao padrão (gemini-3.5-flash-lite) que o usuário pode escolher no
+# Colab: o Flash, um degrau acima na mesma geração. Testado fora do experimento
+# v1.0.0 (dezembro de 2026). Tudo o mais é igual ao perfil do Flash-Lite,
+# inclusive a temperatura, para que só o modelo mude. No nível gratuito, cerca
+# de 20 chamadas por dia. Nota: no nível gratuito a Google usa os dados para
+# melhorar os produtos (aceito pelo autor em 28/09/2026).
+id: gemini-3.5-flash
+provedor: google
+api: chat
+modelo: gemini-3.5-flash
+url_base: https://generativelanguage.googleapis.com/v1beta/openai/
+variavel_chave: GEMINI_API_KEY
+# Sem esforço explícito: o modelo raciocina no próprio padrão.
+esforco_raciocinio: null
+temperatura: 0.0
+max_saida_tokens: 16000
+saida_estruturada_estrita: true
+aceita_seed: false
+# O 3.5 Flash não aparece mais na página de preços (conferida em 03/12/2026);
+# ficam os do Flash atual (3.6 e 3.8 Flash, válidos até 31/12/2026). No
+# gratuito o custo real é zero, e o registrado é só referência.
+moeda: USD
+precos_por_milhao:
+  entrada: 0.75
+  entrada_em_cache: 0.075
+  saida: 3.75
